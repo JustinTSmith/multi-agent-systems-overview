@@ -116,4 +116,4 @@ and building accordingly.
 Third-party foundations, with credit: [Mnemo Cortex](https://github.com/GuyMannDude/mnemo-cortex)
 and gbrain, both open source. The wiring, hooks, workarounds, and
 operating discipline described here are mine. The full machine is mapped
-at [systems](https://github.com/JustinTSmith/systems).
+at [systems](https://github.com/JustinTSmith/multi-agent-systems-overview).

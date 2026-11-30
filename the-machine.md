@@ -4,6 +4,9 @@
 Mac Studio in Squamish. What I built, what it taught me, and what broke
 along the way.*
 
+*Written in August 2026. The counts and the local-model setup have moved
+since; the [README](README.md) carries current, dated numbers.*
+
 ---
 
 In January 2025 I got back the results of a psychometric assessment. I
@@ -314,7 +317,7 @@ which turns out to be a reasonable way to build software for anyone.
 
 *The full architecture map, all case studies, and links to the public
 code are at
-[github.com/JustinTSmith/systems](https://github.com/JustinTSmith/systems).*
+[github.com/JustinTSmith/multi-agent-systems-overview](https://github.com/JustinTSmith/multi-agent-systems-overview).*
 
 *Justin Smith is a product leader who ships AI systems. Squamish, BC.
 [justintsmith.github.io](https://justintsmith.github.io)*

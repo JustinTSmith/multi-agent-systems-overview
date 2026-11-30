@@ -1,5 +1,10 @@
 # Cheap Models, Expensive Mistakes
 
+*Written in August 2026, when the fleet ran on Ollama. Generation has
+since moved to an oMLX server and Ollama now handles embeddings; the
+[README](../README.md#2-local-model-hosting) has the current setup and
+the failures that drove the move.*
+
 Every team running agents eventually asks the same question: how much of
 this can we do on a cheaper model? It is usually asked as a cost
 question, answered with a vibe, and settled by whoever feels strongest
@@ -134,4 +139,4 @@ profile. Mine did not lie to me. It occasionally did nothing at all, and
 knowing which of those two you are dealing with is the whole basis for
 deciding what you can hand it.
 
-The machine is mapped at [systems](https://github.com/JustinTSmith/systems).
+The machine is mapped at [systems](https://github.com/JustinTSmith/multi-agent-systems-overview).

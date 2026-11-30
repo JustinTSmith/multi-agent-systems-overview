@@ -213,4 +213,4 @@ I spent fifteen years hiring for the craft. Building this convinced me
 the next fifteen are about hiring for the judgment, and that a good
 product leader's impact just went up rather than down.
 
-The machine is mapped at [systems](https://github.com/JustinTSmith/systems).
+The machine is mapped at [systems](https://github.com/JustinTSmith/multi-agent-systems-overview).
