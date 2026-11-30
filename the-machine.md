@@ -1,6 +1,6 @@
 # The Machine
 
-*One operator, seventy-three unattended jobs, and roughly ninety agents on a
+*One operator, ninety-seven unattended jobs, and roughly eighty agents on a
 Mac Studio in Squamish. What I built, what it taught me, and what broke
 along the way.*
 
@@ -28,9 +28,10 @@ which I learned by getting it wrong first.
 ## Chapter 1: What is actually running
 
 There is a Mac Studio in my office that does not turn off. On it:
-seventy-three scheduled jobs, which breaks down as forty-one LaunchAgents,
-fourteen cron entries, and eighteen agent jobs. Roughly ninety agents
-spread across thirteen agent companies. Two local model servers, a
+ninety-seven scheduled jobs, which breaks down as fifty-one LaunchAgents,
+thirteen cron entries, twenty-eight OpenClaw agent jobs, and five recurring
+Claude tasks. Roughly eighty agents, most of them in five active
+agent companies. Two local model servers, a
 Postgres instance, a Redis instance, a memory server, and a gateway.
 
 At 7am my phone rings. Not a notification, an actual call. A script
@@ -303,7 +304,7 @@ relaunch that booked $650K before it fully launched. Good work, all of it
 done by specifying and persuading rather than building.
 
 In 2025 I stopped waiting for engineering capacity and started building
-it myself. The result is not elegant. It is seventy-three scheduled jobs
+it myself. The result is not elegant. It is ninety-seven scheduled jobs
 held together by watchdogs and a memory layer I fought into reliability,
 with a health reporter that exists because I kept finding my own outages
 by accident and decided that finding them should be somebody's standing
