@@ -296,7 +296,7 @@ security posture second. That is the honest sequence. It is also the
 sequence most companies are following with agents right now, and the only
 difference that means anything is whether the second step ever happens.
 
-I am not an engineer. I spent fifteen years leading product teams and
+I am not an engineer. I spent 10+ years leading product teams and
 shipping through other people: signup-to-activation from 11 to 31 percent
 in four months, a fifty percent lift in qualified conversion, a product
 relaunch that booked $650K before it fully launched. Good work, all of it

@@ -1,6 +1,6 @@
 # I Built the Product Org I Used to Hire
 
-For fifteen years my job was assembling product organizations: hiring the
+For 10+ years my job was assembling product organizations: hiring the
 PMs, defining the operating model, deciding which specialist role was
 worth a headcount and which was a hat somebody already wore. At Officevibe
 I hired three of the four product managers and built the workflow they
@@ -209,8 +209,9 @@ are solving the wrong problem. That means the near-term shape is not
 fewer product people, it is fewer people doing production work and more
 value concentrated in whoever sets the brief.
 
-I spent fifteen years hiring for the craft. Building this convinced me
-the next fifteen are about hiring for the judgment, and that a good
-product leader's impact just went up rather than down.
+I spent 10 years hiring and honing the craft. Building this convinced me
+the next 10 are about hiring, codifying, evaluating, and systematizing
+judgment, and that a good product leader's impact just went up rather
+than down.
 
 The machine is mapped at [systems](https://github.com/JustinTSmith/multi-agent-systems-overview).
