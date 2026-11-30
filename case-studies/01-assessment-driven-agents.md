@@ -146,5 +146,5 @@ by hand. The other end is a company.
 
 Public code: the scoring engine and runbook are open at
 [Life-Operating-System](https://github.com/JustinTSmith/Life-Operating-System),
-the router at [personal-scripts](https://github.com/JustinTSmith/personal-scripts),
-the whole machine mapped at [systems](https://github.com/JustinTSmith/systems).
+the router lives in a private scripts repo,
+the whole machine mapped at [systems](https://github.com/JustinTSmith/multi-agent-systems-overview).
